@@ -4,16 +4,35 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="robots" content="noindex" />
-  <title>Store Soft — Google Play</title>
-  <!-- Business card QR code: opens Google Play with the UTM tag Play Console counts. -->
-  <meta http-equiv="refresh" content="0;url=https://play.google.com/store/apps/details?id=com.yousoft.storesoft&amp;referrer=utm_source%3Dbusiness-card" />
-  <script>location.replace('https://play.google.com/store/apps/details?id=com.yousoft.storesoft&referrer=utm_source%3Dbusiness-card');</script>
+  <title>Store Soft أصبح دكّاني — Doukkany</title>
+  <!-- Business card QR code (printed as https://storesoft.org/bc). Store Soft was upgraded to
+       Doukkany: this page says so and links to the Doukkany download page. The download page
+       carries utm_* on to Google Play and the Windows installer, so card visits stay countable. -->
   <style>
-    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #f4f7ff; color: #15213d; font: 18px/1.6 "Segoe UI", Tahoma, sans-serif; text-align: center; }
-    a { display: inline-block; margin: 16px; padding: 14px 24px; border-radius: 12px; background: #315ce8; color: #fff; font-weight: 700; text-decoration: none; }
+    :root { --green: #117A4B; --logo: #16955F; --deep: #0B4A2E; --mint: #DDF2E6; --ink: #17212B; --muted: #536273; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px 16px; background: #EEF8F2; color: var(--ink); font: 18px/1.7 "Segoe UI", Tahoma, Arial, sans-serif; text-align: center; }
+    main { width: 100%; max-width: 460px; background: #fff; border: 1px solid var(--mint); border-radius: 20px; padding: 32px 24px; box-shadow: 0 8px 28px rgba(11, 74, 46, .08); }
+    .names { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 0 0 20px; font-weight: 700; font-size: 1.05rem; }
+    .old { color: var(--muted); text-decoration: line-through; }
+    .arrow { color: var(--logo); font-size: 1.4rem; line-height: 1; }
+    .new { color: var(--green); }
+    h1 { margin: 0 0 10px; font-size: 1.6rem; line-height: 1.35; }
+    p { margin: 0 0 24px; color: var(--muted); }
+    .btn { display: block; min-height: 52px; padding: 14px 24px; border-radius: 14px; background: var(--green); color: #fff; font-weight: 700; font-size: 1.1rem; text-decoration: none; }
+    .btn:hover { background: var(--deep); }
+    .btn:focus-visible { outline: 3px solid var(--logo); outline-offset: 3px; }
+    .fr { margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--mint); font-size: .95rem; color: var(--muted); }
+    .fr a { color: var(--green); font-weight: 700; }
   </style>
 </head>
 <body>
-  <a href="https://play.google.com/store/apps/details?id=com.yousoft.storesoft&amp;referrer=utm_source%3Dbusiness-card">افتح Store Soft على Google Play</a>
+  <main>
+    <div class="names" dir="ltr"><span class="old">Store Soft</span><span class="arrow" aria-hidden="true">&rarr;</span><span class="new">Doukkany</span></div>
+    <h1>طوّرنا Store Soft، وأصبح اسمه الآن دكّاني</h1>
+    <p>دكّاني هو برنامجنا الجديد لتسيير المحلات، يعمل على الهاتف والحاسوب.</p>
+    <a class="btn" href="https://yousoft.site/doukkany-site/download/?lang=ar&amp;utm_source=business-card&amp;utm_medium=print">حمّل دكّاني</a>
+    <div class="fr" lang="fr" dir="ltr">Store Soft devient Doukkany. <a href="https://yousoft.site/doukkany-site/download/?lang=fr&amp;utm_source=business-card&amp;utm_medium=print">Télécharger Doukkany</a></div>
+  </main>
 </body>
 </html>
